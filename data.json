@@ -1714,10 +1714,10 @@
 	},
 	"cachy": {
 		"desktop": {
-			"url": "https://iso.cachyos.org/desktop/260628",
-			"iso_file": "cachyos-desktop-linux-260628.iso",
-			"sig_file": "cachyos-desktop-linux-260628.iso.sig",
-			"sum_file": "cachyos-desktop-linux-260628.iso.sha256"
+			"url": "https://iso.cachyos.org/desktop/260809",
+			"iso_file": "cachyos-desktop-linux-260809.iso",
+			"sig_file": "cachyos-desktop-linux-260809.iso.sig",
+			"sum_file": "cachyos-desktop-linux-260809.iso.sha256"
 		},
 		"handheld": {
 			"url": "https://iso.cachyos.org/handheld/260628",
