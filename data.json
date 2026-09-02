@@ -2118,9 +2118,9 @@
 	},
 	"endeavour": {
 		"url": "https://mirrors.gigenet.com/endeavouros/iso",
-		"iso_file": "EndeavourOS_Titan-2026.03.06.iso",
-		"sig_file": "EndeavourOS_Titan-2026.03.06.iso.sig",
-		"sum_file": "EndeavourOS_Titan-2026.03.06.iso.sha512"
+		"iso_file": "EndeavourOS_Titan-Nova-2026.08.15.iso",
+		"sig_file": "EndeavourOS_Titan-Nova-2026.08.15.iso.sig",
+		"sum_file": "EndeavourOS_Titan-Nova-2026.08.15.iso.sha512sum"
 	},
 	"fedora": {
 		"workstation": {
