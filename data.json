@@ -4538,15 +4538,15 @@
 	},
 	"tails": {
 		"usb": {
-			"url": "https://download.tails.net/tails/stable/tails-amd64-7.12",
-			"iso_file": "tails-amd64-7.12.img",
-			"sig_file": "tails-amd64-7.12.img.sig",
+			"url": "https://download.tails.net/tails/stable/tails-amd64-7.13",
+			"iso_file": "tails-amd64-7.13.img",
+			"sig_file": "tails-amd64-7.13.img.sig",
 			"sum_file": null
 		},
 		"vm": {
-			"url": "https://download.tails.net/tails/stable/tails-amd64-7.12",
-			"iso_file": "tails-amd64-7.12.iso",
-			"sig_file": "tails-amd64-7.12.iso.sig",
+			"url": "https://download.tails.net/tails/stable/tails-amd64-7.13",
+			"iso_file": "tails-amd64-7.13.iso",
+			"sig_file": "tails-amd64-7.13.iso.sig",
 			"sum_file": null
 		}
 	},
