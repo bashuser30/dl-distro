@@ -105,6 +105,16 @@ error()
 	printf >&2 "%b%bERROR:%b %s%b\n" "$bold" "$red" "$nc" "$1" "$reset"
 }
 
+archive_notice()
+{
+	warn "dl-distro is archived and no longer maintained."
+	printf >&2 "%s\n" \
+		"Image data is out of date: some downloads may fail or be end-of-life." \
+		"Download images from each distribution's website instead." \
+		"Want to maintain dl-distro? Email bashuser30@mailbox.org." \
+		""
+}
+
 die()
 {
 	error "$1"
@@ -270,6 +280,7 @@ manual_download()
 
 	printf "\e[2J\e[H"
 
+	archive_notice
 	msg "${green}Download files$reset"
 	msg ""
 
@@ -1056,6 +1067,7 @@ traverse_json_file()
 
 	printf "\e[2J\e[H"
 
+	archive_notice
 	msg "${und}$distro_pretty_name"
 
 	select json_choice in "${json_options[@]}"; do
@@ -1085,6 +1097,7 @@ main_menu()
 
 	printf "\e[2J\e[H"
 
+	archive_notice
 	msg "${und}Main Menu"
 
 	select main_menu_choice in "${sorted_distros[@]}"; do
@@ -1218,6 +1231,8 @@ parse_opts()
 
 main()
 {
+	archive_notice
+
 	((EUID == 0)) && die "Do not run as root."
 
 	dependency_check "jq" "wget"
