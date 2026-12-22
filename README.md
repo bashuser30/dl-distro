@@ -2,6 +2,17 @@
 
 Bash script for downloading and verifying OS images.
 
+> [!WARNING]
+> **This project is archived and no longer maintained.**
+>
+> Image data is no longer updated, so many downloads are out of date, point to
+> end-of-life releases, or no longer work. Please download images directly from
+> each distribution's website instead.
+>
+> If you would like to take over or help maintain dl-distro, email
+> [bashuser30@mailbox.org](mailto:bashuser30@mailbox.org) and the repository
+> can be unarchived.
+
 ## Description
 
 dl-distro aims to make downloading and verifying OS images quick and easy.
